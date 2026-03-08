@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PC Tech News</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+<h1>PC Tech News</h1>
+<p>Todo sobre componentes de computadoras</p>
+</header>
+
+<nav>
+<a href="#componentes">Componentes</a>
+<a href="#precios">Precios</a>
+<a href="#armarpc">Cómo armar tu PC</a>
+<a href="#noticias">Noticias</a>
+<a href="#video">Video</a>
+<a href="#redes">Redes</a>
+<a href="#ubicacion">Ubicación</a>
+</nav>
+
+<div class="container">
+
+<section id="componentes" class="section">
+
+<h2>Componentes de una PC</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7">
+<h3>Procesador (CPU)</h3>
+<p>El cerebro del computador.</p>
+<button onclick="cpu()">Más información</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1563206767-5b18f218e8de">
+<h3>Memoria RAM</h3>
+<p>Permite ejecutar programas rápidamente.</p>
+<button onclick="ram()">Más información</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1591488320449-011701bb6704">
+<h3>Tarjeta Gráfica</h3>
+<p>Procesa gráficos y videojuegos.</p>
+<button onclick="gpu()">Más información</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1591799265444-d66432b91588">
+<h3>SSD</h3>
+<p>Almacenamiento moderno rápido.</p>
+<button onclick="ssd()">Más información</button>
+</div>
+
+</div>
+
+<div id="info" class="info-box"></div>
+
+</section>
+
+<section id="precios" class="section">
+
+<h2>Precios de Componentes</h2>
+
+<canvas id="grafica"></canvas>
+
+</section>
+
+<section id="armarpc" class="section">
+
+<h2>Cómo armar tu PC</h2>
+
+<div class="steps">
+
+<button onclick="step1()">Paso 1</button>
+<button onclick="step2()">Paso 2</button>
+<button onclick="step3()">Paso 3</button>
+<button onclick="step4()">Paso 4</button>
+
+<p id="armado"></p>
+
+<img id="imagenPaso" class="step-img">
+
+</div>
+
+<h3>Video explicando cómo armar una PC</h3>
+
+<iframe src="https://www.youtube.com/embed/IhX0fOUYd8Q"></iframe>
+
+</section>
+
+<section id="noticias" class="section">
+
+<h2>Noticias de Tecnología</h2>
+
+<div class="news">
+<h3>Nuevas GPUs más potentes</h3>
+<p>Las nuevas tarjetas gráficas ofrecen más rendimiento para videojuegos.</p>
+</div>
+
+<div class="news">
+<h3>SSD más rápidos</h3>
+<p>Los nuevos SSD NVMe permiten iniciar el sistema operativo en segundos.</p>
+</div>
+
+</section>
+
+<section id="video" class="section">
+
+<h2>Video sobre componentes</h2>
+
+<iframe src="https://www.youtube.com/embed/yF5xtcLjTMo"></iframe>
+
+</section>
+
+<section id="redes" class="section">
+
+<h2>Redes Sociales</h2>
+
+<div class="social">
+
+<a href="https://instagram.com">Instagram</a>
+<a href="https://tiktok.com">TikTok</a>
+<a href="https://facebook.com">Facebook</a>
+
+</div>
+
+</section>
+
+<section id="ubicacion" class="section">
+
+<h2>Ubicación UNPHU</h2>
+
+<iframe src="https://maps.google.com/maps?q=unphu%20santo%20domingo&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+
+</section>
+
+<img class="gojo" src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif">
+
+</div>
+
+<footer>
+<p>Proyecto sobre componentes de computadora</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
